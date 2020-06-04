@@ -25,3 +25,7 @@
 ## LICENSE
 
 This project is licensed under [MIT](LICENSE).
+
+## Donate
+
+![Donate](https://files-cdn.cnblogs.com/files/meowv/donate.bmp)
